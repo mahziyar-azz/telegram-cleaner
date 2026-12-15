@@ -1,0 +1,11 @@
+# Telegram MTProto client (userbot / self-bot)
+telethon>=1.36,<2.0
+
+# Live terminal dashboard
+rich>=13.7
+
+# .env support
+python-dotenv>=1.0
+
+# SOCKS proxy support for Telethon (optional, but required for PROXY_* to work)
+python-socks[asyncio]>=2.4.4
