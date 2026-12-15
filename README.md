@@ -332,6 +332,7 @@ Exit codes: `0` success · `1` some items failed · `2` configuration error ·
 │   └── make_screenshot.py      # regenerates docs/dashboard.svg (sample data)
 ├── .env.example                # every setting, documented
 ├── .gitignore                  # .env, sessions, logs, reports
+├── LICENSE                     # MIT
 └── requirements.txt
 ```
 
@@ -371,5 +372,9 @@ several sessions instead of one huge batch.
 
 ---
 
-**License:** MIT. **No warranty.** You are responsible for what this does to your
-account.
+## License
+
+[MIT](LICENSE) © 2026 Mahziyar Azimzadeh
+
+**No warranty.** You are responsible for what this does to your account.
+
