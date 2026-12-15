@@ -376,5 +376,9 @@ several sessions instead of one huge batch.
 
 [MIT](LICENSE) © 2026 Mahziyar Azimzadeh
 
-**No warranty.** You are responsible for what this does to your account.
+> [!CAUTION]
+> **No warranty. You are responsible for what this does to your account.**
+> Automating a user account can break Telegram's Terms of Service, and bulk
+> leaving or deleting can get the account rate-limited or banned. Use it on your
+> own account, at your own risk.
 
