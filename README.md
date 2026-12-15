@@ -28,7 +28,8 @@ and every run is written to a log file and a JSON report.
 This program controls your account through the official MTProto API, exactly like
 a third-party Telegram app would. That means:
 
-- **Automating a user account can violate Telegram's Terms of Service.** Bulk
+- **Automating a user account can violate
+  [Telegram's Terms of Service](https://telegram.org/tos).** Bulk
   leaving/deleting looks like spam to their anti-abuse systems. Use it on your own
   account, in small batches, and accept the risk.
 - Deleting private chats with `revoke` **removes the history for both sides**.
@@ -378,7 +379,8 @@ several sessions instead of one huge batch.
 
 > [!CAUTION]
 > **No warranty. You are responsible for what this does to your account.**
-> Automating a user account can break Telegram's Terms of Service, and bulk
-> leaving or deleting can get the account rate-limited or banned. Use it on your
-> own account, at your own risk.
+> Automating a user account can break
+> [Telegram's Terms of Service](https://telegram.org/tos), and bulk leaving or
+> deleting can get the account rate-limited or banned. Use it on your own account,
+> at your own risk.
 
