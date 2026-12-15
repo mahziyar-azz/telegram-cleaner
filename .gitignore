@@ -11,6 +11,9 @@ logs/
 reports/
 *.log
 
+# --- private notes ---
+devlog.md
+
 # --- python ---
 __pycache__/
 *.py[cod]

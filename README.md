@@ -18,7 +18,7 @@ and every run is written to a log file and a JSON report.
 
 ![Telegram Account Cleaner - live dashboard at the end of a run](docs/dashboard.svg)
 
-> Dashboard generated with `python tools/make_screenshot.py` (sample data, no Telegram connection).
+> Dashboard generated with `python tools/make_screenshot.py` (sample data).
 
 
 ---
