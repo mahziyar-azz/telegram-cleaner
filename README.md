@@ -324,12 +324,14 @@ Exit codes: `0` success · `1` some items failed · `2` configuration error ·
 │   ├── logging_setup.py        # file log + live log handlers
 │   └── report.py               # JSON report writer
 ├── docs/
-│   ├── logo.png                # cropped logo (repo avatar / social preview)
-│   ├── logo-icon.png           # icon at the top of this README
+│   ├── logo.png                # full logo (mark + wordmark), transparent
+│   ├── logo-icon.png           # icon only — the logo at the top of this README
+│   ├── logo-avatar.png         # icon on #0D1117 — repo avatar / social preview
 │   ├── dashboard.svg           # dashboard render (sample data)
 │   ├── run-results.png         # results table from a real run
 │   └── source/                 # original logo.jpeg + screenshot, untouched
 ├── tools/
+│   ├── make_logo.py            # regenerates the three logo files from docs/source
 │   └── make_screenshot.py      # regenerates docs/dashboard.svg (sample data)
 ├── .env.example                # every setting, documented
 ├── .gitignore                  # .env, sessions, logs, reports
